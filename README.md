@@ -144,3 +144,5 @@ Workflow: protect `main`, work on `feat/*` branches with small commits (`feat: a
 - Session cookies are signed but not revocable server-side.
 - Rate limiting is in-memory and per process.
 - The agent calls its own API over HTTP on purpose (to learn); production code would share a service layer.
+
+Built while learning full-stack development
