@@ -2,6 +2,8 @@
 
 One small app that touches the whole stack: FastAPI + PostgreSQL + React, Google OIDC login, Swagger docs, Open-Meteo weather, Docker, Coolify and Cloud Run deploys, an LLM tool-calling agent, an MCP server, GitHub CI and pytest.
 
+Live demo: https://todo-app-472799838346.asia-south1.run.app
+
 ## Architecture
 
 ```mermaid
